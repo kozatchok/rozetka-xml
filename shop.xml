@@ -27493,7 +27493,7 @@ RTX 3060 Ti Dual Mini OC</strong></p>
 <param name="Гарантия">6 месяцев</param>
 <param name="Доставка/Оплата">Відправка замовлень протягом 1-3 робочих днів (переважно відправка в понеділок, середу, п'ятницю).  В зв'язку з перебоями електропостачання та інтернету можливі затримки в опрацюванні замовлень. В деяких індивідуальних випадках необхідна передплата.</param>
 </offer>
-<offer id="2025919811" available="true">
+<offer id="2025919811" available="false">
 <url>https://kozatchok.prom.ua/p2025919811-komplekt-materinskaya-plata.html</url>
 <price>4790</price>
 <currencyId>UAH</currencyId>
@@ -27514,7 +27514,7 @@ RTX 3060 Ti Dual Mini OC</strong></p>
 <description_ua>
 <![CDATA[ <p><strong>Комплект:</strong></p> <p><strong>-&nbsp; материнська плата X79G, LGA 2011 (нова);&nbsp;</strong>(код&nbsp;№3022)</p> <p><strong>- процесор&nbsp;Intel Xeon E5-2690 V2, 3,0&nbsp;GHz 10 ядер (20 потоків)&nbsp;(Б/В) ОЕМ;&nbsp;&nbsp;</strong>(код&nbsp;№3139)</p> <p><strong>- RAM&nbsp;DDR3 16 GB (1 x 16 GB) 1866GHz ECC&nbsp;(Б/В).&nbsp;</strong>(код&nbsp;№776)</p> <p>&nbsp;</p> <p>&nbsp;</p> <p><span style="font-size:16px"><u><strong>Характеристики</strong></u></span></p> <p><strong>Процесор</strong></p> <ul> <li>Модель:&nbsp;<strong>Intel Xeon E5-2690 V2, 3,0&nbsp;GHz;</strong></li> <li>Кількість ядер (потоків): <strong>&nbsp;</strong>&nbsp;&nbsp;<strong>10 ядер (20 потоків);</strong></li> <li>Тактова частота: &nbsp;<strong>3,0GHz (3.6GHz TurboBoost).</strong></li> <li>Об&#39;єм кешу: <strong>L3 25 MB</strong></li> <li><strong>TDP:&nbsp;130 Watt</strong></li> </ul> <p><strong>Материнська плата</strong></p> <ul> <li><strong>Модель</strong>: X79G;</li> <li><strong>Форм-фактор:</strong>&nbsp;Micro-ATX.</li> <li><strong>Сокет:&nbsp;</strong>LGA2011.</li> <li><strong>Максимальна частота ОЗУ:</strong>&nbsp;1866GHz.</li> <li><strong>Кількість слотів пам&#39;яті:</strong>&nbsp;4, Dual Channels;</li> <li><strong>Чіпсет</strong>: Intel C600/X79.</li> <li><strong>Мережа</strong>: Realtek RTL8168/8111;</li> <li><strong>Звук:</strong>&nbsp;Realtek ATI Radeon HDMI:</li> <li><strong>Внутрішні роз&#39;єми:</strong>&nbsp;&nbsp;2x PCI Expless x1; 1x PCI Express x16 3,0; 1x M.2; 4x SATA II;&nbsp;</li> <li><strong>Порти:</strong>&nbsp;6x USB 2.0; 1x PS/2 keyboard; 1x PS/2 mouse; 1x RJ-45; 3x audio inout.</li> <li><strong>Живлення</strong>: 24+ 8 pin;</li> <li><strong>Розміри:</strong>&nbsp;215 х 185 мм;</li> <li><strong>Пакування</strong>: ОЕМ.</li> </ul> <p><strong>Оперативна пам&#39;ять</strong></p> <ul> <li><strong>Об&#39;єм: 16 GB&nbsp;(1 x 16 GB);</strong></li> <li><strong>Стандарт: DDR3 ECC;</strong></li> <li><strong>Частота:&nbsp;1866 MHz.</strong></li> <li><strong>ЕСС (автовиправлення помилок): є.</strong></li> </ul> <p>&nbsp;</p> <p>&nbsp;</p> <p><strong>Компект поставки:</strong></p> <p>1. Материнська плата.</p> <p>2. Процесор.</p> <p>3. Оперативна пам&#39;ять.</p> <p>4. Кабель SATA.</p> <p>5. Задня планка матплати для монтажу у системний блок.</p> <p>6. Рамка перехідник для кріплення кулера AMD на сокет 2011.</p> ]]>
 </description_ua>
-<stock_quantity>5</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <param name="Сокет">Socket 2011</param>
 <param name="Формфактор">MicroATX</param>
 <param name="Поддержка памяти">DDR3</param>
@@ -27527,7 +27527,7 @@ RTX 3060 Ti Dual Mini OC</strong></p>
 <param name="Гарантия">6 месяцев</param>
 <param name="Доставка/Оплата">Відправка замовлень протягом 1-3 робочих днів (переважно відправка в понеділок, середу, п'ятницю).  В зв'язку з перебоями електропостачання та інтернету можливі затримки в опрацюванні замовлень. В деяких індивідуальних випадках необхідна передплата.</param>
 </offer>
-<offer id="2025922495" available="true">
+<offer id="2025922495" available="false">
 <url>https://kozatchok.prom.ua/p2025922495-komplekt-materinskaya-plata.html</url>
 <price>6340</price>
 <currencyId>UAH</currencyId>
@@ -27548,7 +27548,7 @@ RTX 3060 Ti Dual Mini OC</strong></p>
 <description_ua>
 <![CDATA[ <p><strong>Комплект:</strong></p> <p><strong>-&nbsp; материнська плата X79G, LGA 2011 (нова);&nbsp;</strong>(код&nbsp;№3022)</p> <p><strong>- процесор&nbsp;Intel Xeon E5-2690 V2, 3,0&nbsp;GHz 10 ядер (20 потоків)&nbsp;(Б/В) ОЕМ;&nbsp;&nbsp;</strong>(код&nbsp;№3139)</p> <p><strong>- RAM&nbsp;DDR3 32&nbsp;GB (2 x 16 GB) 1866GHz ECC&nbsp;(Б/В).&nbsp;</strong>(код&nbsp;№776)</p> <p>&nbsp;</p> <p>&nbsp;</p> <p><u><strong>Характеристики</strong></u></p> <p><strong>Процесор</strong></p> <ul> <li>Модель:&nbsp;<strong>Intel Xeon E5-2690 V2, 3,0&nbsp;GHz;</strong></li> <li>Кількість ядер (потоків): <strong>&nbsp;</strong>&nbsp;&nbsp;<strong>10 ядер (20 потоків);</strong></li> <li>Тактова частота: &nbsp;<strong>3,0GHz (3.6GHz TurboBoost).</strong></li> <li>Об&#39;єм кешу: <strong>L3 25 MB</strong></li> <li><strong>TDP:&nbsp;130 Watt</strong></li> </ul> <p><strong>Материнська плата</strong></p> <ul> <li><strong>Модель</strong>: X79G;</li> <li><strong>Форм-фактор:</strong>&nbsp;Micro-ATX.</li> <li><strong>Сокет:&nbsp;</strong>LGA2011.</li> <li><strong>Максимальна частота ОЗУ:</strong>&nbsp;1866GHz.</li> <li><strong>Кількість слотів пам&#39;яті:</strong>&nbsp;4, Dual Channels;</li> <li><strong>Чіпсет</strong>: Intel C600/X79.</li> <li><strong>Мережа</strong>: Realtek RTL8168/8111;</li> <li><strong>Звук:</strong>&nbsp;Realtek ATI Radeon HDMI:</li> <li><strong>Внутрішні роз&#39;єми:</strong>&nbsp;&nbsp;2x PCI Expless x1; 1x PCI Express x16 3,0; 1x M.2; 4x SATA II;&nbsp;</li> <li><strong>Порти:</strong>&nbsp;6x USB 2.0; 1x PS/2 keyboard; 1x PS/2 mouse; 1x RJ-45; 3x audio inout.</li> <li><strong>Живлення</strong>: 24+ 8 pin;</li> <li><strong>Розміри:</strong>&nbsp;215 х 185 мм;</li> <li><strong>Пакування</strong>: ОЕМ.</li> </ul> <p><strong>Оперативна пам&#39;ять</strong></p> <ul> <li><strong>Об&#39;єм: 32&nbsp;GB (2 x 16 GB);</strong></li> <li><strong>Стандарт: DDR3 ECC;</strong></li> <li><strong>Частота:&nbsp;1866 MHz.</strong></li> <li><strong>ЕСС (автовиправлення помилок): є.</strong></li> </ul> <p>&nbsp;</p> <p>&nbsp;</p> <p><strong>Компект поставки:</strong></p> <p>1. Материнська плата.</p> <p>2. Процесор.</p> <p>3. Оперативна пам&#39;ять.</p> <p>4. Кабель SATA.</p> <p>5. Задня планка матплати для монтажу у системний блок.</p> <p>6. Рамка перехідник для кріплення кулера AMD на сокет 2011.</p> ]]>
 </description_ua>
-<stock_quantity>5</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <param name="Сокет">Socket 2011</param>
 <param name="Формфактор">MicroATX</param>
 <param name="Поддержка памяти">DDR3</param>
@@ -27561,7 +27561,7 @@ RTX 3060 Ti Dual Mini OC</strong></p>
 <param name="Гарантия">6 месяцев</param>
 <param name="Доставка/Оплата">Відправка замовлень протягом 1-3 робочих днів (переважно відправка в понеділок, середу, п'ятницю).  В зв'язку з перебоями електропостачання та інтернету можливі затримки в опрацюванні замовлень. В деяких індивідуальних випадках необхідна передплата.</param>
 </offer>
-<offer id="2025924185" available="true">
+<offer id="2025924185" available="false">
 <url>https://kozatchok.prom.ua/p2025924185-komplekt-materinskaya-plata.html</url>
 <price>7140</price>
 <currencyId>UAH</currencyId>
@@ -27585,7 +27585,7 @@ RTX 3060 Ti Dual Mini OC</strong></p>
 <description_ua>
 <![CDATA[ <p><strong>Комплект:</strong></p> <p><strong>-&nbsp; материнська плата X79G, LGA 2011 (нова);&nbsp;</strong>(код&nbsp;№3022)</p> <p><strong>- процесор&nbsp;Intel Xeon E5-2690 V2, 3,0&nbsp;GHz 10 ядер (20 потоків)&nbsp;(Б/В) ОЕМ;&nbsp;&nbsp;</strong>(код&nbsp;№3139)</p> <p><strong>- RAM&nbsp;DDR3 32&nbsp;GB (2 x 16 GB) 1866GHz ECC&nbsp;(Б/В).&nbsp;</strong>(код&nbsp;№776)</p> <p>-&nbsp;<strong>Охолодження для процесора Cold State Extreme 602 90 мм 3-pin&nbsp;</strong>(код&nbsp;№225)</p> <p>&nbsp;</p> <p><u><span style="font-size:18px"><strong>Характеристики</strong></span></u></p> <p><strong>Процесор</strong></p> <ul> <li>Модель:&nbsp;<strong>Intel Xeon E5-2690 V2, 3,0&nbsp;GHz;</strong></li> <li>Кількість ядер (потоків): <strong>&nbsp;</strong>&nbsp;&nbsp;<strong>10 ядер (20 потоків);</strong></li> <li>Тактова частота: &nbsp;<strong>3,0GHz (3.6GHz TurboBoost).</strong></li> <li>Об&#39;єм кешу: <strong>L3 25 MB</strong></li> <li><strong>TDP:&nbsp;130 Watt</strong></li> </ul> <p><strong>Материнська плата</strong></p> <ul> <li><strong>Модель</strong>: X79G;</li> <li><strong>Форм-фактор:</strong>&nbsp;Micro-ATX.</li> <li><strong>Сокет:&nbsp;</strong>LGA2011.</li> <li><strong>Максимальна частота ОЗУ:</strong>&nbsp;1866GHz.</li> <li><strong>Кількість слотів пам&#39;яті:</strong>&nbsp;4, Dual Channels;</li> <li><strong>Чіпсет</strong>: Intel C600/X79.</li> <li><strong>Мережа</strong>: Realtek RTL8168/8111;</li> <li><strong>Звук:</strong>&nbsp;Realtek ATI Radeon HDMI:</li> <li><strong>Внутрішні роз&#39;єми:</strong>&nbsp;&nbsp;2x PCI Expless x1; 1x PCI Express x16 3,0; 1x M.2; 4x SATA II;&nbsp;</li> <li><strong>Порти:</strong>&nbsp;6x USB 2.0; 1x PS/2 keyboard; 1x PS/2 mouse; 1x RJ-45; 3x audio inout.</li> <li><strong>Живлення</strong>: 24+ 8 pin;</li> <li><strong>Розміри:</strong>&nbsp;215 х 185 мм;</li> <li><strong>Пакування</strong>: ОЕМ.</li> </ul> <p><strong>Оперативна пам&#39;ять</strong></p> <ul> <li><strong>Об&#39;єм: 32&nbsp;GB (2 x 16 GB);</strong></li> <li><strong>Стандарт: DDR3 ECC;</strong></li> <li><strong>Частота:&nbsp;1866 MHz.</strong></li> <li><strong>ЕСС (автовиправлення помилок): є.</strong></li> </ul> <p>&nbsp;</p> <p><strong>Охолодження для процесора</strong></p> <ul> <li><strong>Розмір вентилятора:&nbsp;2 шт, 90&times;90&times;25 мм;</strong></li> <li><strong>Тип: двохсекційна башта;</strong></li> <li><strong>Кількість теплових трубок: 6&nbsp;шт&nbsp;діаметр 6 мм;</strong></li> <li><strong>Максимальна швидкість: 1800 &plusmn;10% об/хв;</strong></li> <li><strong>Інтерфейс підключення: 3-pin;</strong></li> <li><strong>Теплопакет: 150 Вт</strong></li> </ul> <p>&nbsp;</p> <p><strong>Компект поставки:</strong></p> <p>1. Материнська плата.</p> <p>2. Процесор.</p> <p>3. Оперативна пам&#39;ять.</p> <p>4. Охолодження для процесора;</p> <p>5. Кабель SATA.</p> <p>6. Задня планка матплати для монтажу у системний блок.</p> <p>7. Рамка перехідник для кріплення кулера AMD на сокет 2011.</p> ]]>
 </description_ua>
-<stock_quantity>5</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <param name="Сокет">Socket 2011</param>
 <param name="Формфактор">MicroATX</param>
 <param name="Поддержка памяти">DDR3</param>
@@ -27598,7 +27598,7 @@ RTX 3060 Ti Dual Mini OC</strong></p>
 <param name="Гарантия">6 месяцев</param>
 <param name="Доставка/Оплата">Відправка замовлень протягом 1-3 робочих днів (переважно відправка в понеділок, середу, п'ятницю).  В зв'язку з перебоями електропостачання та інтернету можливі затримки в опрацюванні замовлень. В деяких індивідуальних випадках необхідна передплата.</param>
 </offer>
-<offer id="2025927894" available="true">
+<offer id="2025927894" available="false">
 <url>https://kozatchok.prom.ua/p2025927894-komplekt-materinskaya-plata.html</url>
 <price>5580</price>
 <currencyId>UAH</currencyId>
@@ -27622,7 +27622,7 @@ RTX 3060 Ti Dual Mini OC</strong></p>
 <description_ua>
 <![CDATA[ <p><strong>Комплект:</strong></p> <p><strong>-&nbsp; материнська плата X79G, LGA 2011 (нова);&nbsp;</strong>(код&nbsp;№3022)</p> <p><strong>- процесор&nbsp;Intel Xeon E5-2690 V2, 3,0&nbsp;GHz 10 ядер (20 потоків)&nbsp;(Б/В) ОЕМ;&nbsp;&nbsp;</strong>(код&nbsp;№3139)</p> <p><strong>- RAM&nbsp;DDR3 16 GB (1 x 16 GB)&nbsp;1866GHz ECC&nbsp;(Б/В).&nbsp;</strong>(код&nbsp;№776)</p> <p>-&nbsp;<strong>Охолодження для процесора Cold State Extreme 602 90 мм 3-pin&nbsp;</strong>(код&nbsp;№225)</p> <p>&nbsp;</p> <p><u><span style="font-size:18px"><strong>Характеристики</strong></span></u></p> <p><strong>Процесор</strong></p> <ul> <li>Модель:&nbsp;<strong>Intel Xeon E5-2690 V2, 3,0&nbsp;GHz;</strong></li> <li>Кількість ядер (потоків): <strong>&nbsp;</strong>&nbsp;&nbsp;<strong>10 ядер (20 потоків);</strong></li> <li>Тактова частота: &nbsp;<strong>3,0GHz (3.6GHz TurboBoost).</strong></li> <li>Об&#39;єм кешу: <strong>L3 25 MB</strong></li> <li><strong>TDP:&nbsp;130 Watt</strong></li> </ul> <p><strong>Материнська плата</strong></p> <ul> <li><strong>Модель</strong>: X79G;</li> <li><strong>Форм-фактор:</strong>&nbsp;Micro-ATX.</li> <li><strong>Сокет:&nbsp;</strong>LGA2011.</li> <li><strong>Максимальна частота ОЗУ:</strong>&nbsp;1866GHz.</li> <li><strong>Кількість слотів пам&#39;яті:</strong>&nbsp;4, Dual Channels;</li> <li><strong>Чіпсет</strong>: Intel C600/X79.</li> <li><strong>Мережа</strong>: Realtek RTL8168/8111;</li> <li><strong>Звук:</strong>&nbsp;Realtek ATI Radeon HDMI:</li> <li><strong>Внутрішні роз&#39;єми:</strong>&nbsp;&nbsp;2x PCI Expless x1; 1x PCI Express x16 3,0; 1x M.2; 4x SATA II;&nbsp;</li> <li><strong>Порти:</strong>&nbsp;6x USB 2.0; 1x PS/2 keyboard; 1x PS/2 mouse; 1x RJ-45; 3x audio inout.</li> <li><strong>Живлення</strong>: 24+ 8 pin;</li> <li><strong>Розміри:</strong>&nbsp;215 х 185 мм;</li> <li><strong>Пакування</strong>: ОЕМ.</li> </ul> <p><strong>Оперативна пам&#39;ять</strong></p> <ul> <li><strong>Об&#39;єм: 16 GB (1 x 16 GB);</strong></li> <li><strong>Стандарт: DDR3 ECC;</strong></li> <li><strong>Частота:&nbsp;1866 MHz.</strong></li> <li><strong>ЕСС (автовиправлення помилок): є.</strong></li> </ul> <p>&nbsp;</p> <p><strong>Охолодження для процесора</strong></p> <ul> <li><strong>Розмір вентилятора:&nbsp;2 шт, 90&times;90&times;25 мм;</strong></li> <li><strong>Тип: двохсекційна башта;</strong></li> <li><strong>Кількість теплових трубок: 6 шт&nbsp;діаметр 6 мм;</strong></li> <li><strong>Максимальна швидкість: 1800 &plusmn;10% об/хв;</strong></li> <li><strong>Інтерфейс підключення: 3-pin;</strong></li> <li><strong>Теплопакет: 150 Вт</strong></li> </ul> <p>&nbsp;</p> <p><strong>Компект поставки:</strong></p> <p>1. Материнська плата.</p> <p>2. Процесор.</p> <p>3. Оперативна пам&#39;ять.</p> <p>4. Охолодження для процесора;</p> <p>5. Кабель SATA.</p> <p>6. Задня планка матплати для монтажу у системний блок.</p> <p>7. Рамка перехідник для кріплення кулера AMD на сокет 2011.</p> ]]>
 </description_ua>
-<stock_quantity>5</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <param name="Сокет">Socket 2011</param>
 <param name="Формфактор">MicroATX</param>
 <param name="Поддержка памяти">DDR3</param>
@@ -27635,7 +27635,7 @@ RTX 3060 Ti Dual Mini OC</strong></p>
 <param name="Гарантия">6 месяцев</param>
 <param name="Доставка/Оплата">Відправка замовлень протягом 1-3 робочих днів (переважно відправка в понеділок, середу, п'ятницю).  В зв'язку з перебоями електропостачання та інтернету можливі затримки в опрацюванні замовлень. В деяких індивідуальних випадках необхідна передплата.</param>
 </offer>
-<offer id="2025930061" available="true">
+<offer id="2025930061" available="false">
 <url>https://kozatchok.prom.ua/p2025930061-komplekt-materinskaya-plata.html</url>
 <price>7160</price>
 <currencyId>UAH</currencyId>
@@ -27658,7 +27658,7 @@ RTX 3060 Ti Dual Mini OC</strong></p>
 <description_ua>
 <![CDATA[ <p><strong>Комплект:</strong></p> <p><strong>-&nbsp; материнська плата X79G, LGA 2011 (нова);&nbsp;</strong>(код&nbsp;№3022)</p> <p><strong>- процесор&nbsp;Intel Xeon E5-2690 V2, 3,0&nbsp;GHz 10 ядер (20 потоків)&nbsp;(Б/В) ОЕМ;&nbsp;&nbsp;</strong>(код&nbsp;№3139)</p> <p><strong>- RAM&nbsp;DDR3 32&nbsp;GB (2 x 16 GB) 1866GHz ECC&nbsp;(Б/В).&nbsp;</strong>(код&nbsp;№776)</p> <p>-&nbsp;<strong>Охолодження для процесора BingHong Ice Storm 603 3-pin 120 мм&nbsp;</strong>(код&nbsp;№276)</p> <p>&nbsp;</p> <p><u><span style="font-size:18px"><strong>Характеристики</strong></span></u></p> <p><strong>Процесор</strong></p> <ul> <li>Модель:&nbsp;<strong>Intel Xeon E5-2690 V2, 3,0&nbsp;GHz;</strong></li> <li>Кількість ядер (потоків): <strong>&nbsp;</strong>&nbsp;&nbsp;<strong>10 ядер (20 потоків);</strong></li> <li>Тактова частота: &nbsp;<strong>3,0GHz (3.6GHz TurboBoost).</strong></li> <li>Об&#39;єм кешу: <strong>L3 25 MB</strong></li> <li><strong>TDP:&nbsp;130 Watt</strong></li> </ul> <p><strong>Материнська плата</strong></p> <ul> <li><strong>Модель</strong>: X79G;</li> <li><strong>Форм-фактор:</strong>&nbsp;Micro-ATX.</li> <li><strong>Сокет:&nbsp;</strong>LGA2011.</li> <li><strong>Максимальна частота ОЗУ:</strong>&nbsp;1866GHz.</li> <li><strong>Кількість слотів пам&#39;яті:</strong>&nbsp;4, Dual Channels;</li> <li><strong>Чіпсет</strong>: Intel C600/X79.</li> <li><strong>Мережа</strong>: Realtek RTL8168/8111;</li> <li><strong>Звук:</strong>&nbsp;Realtek ATI Radeon HDMI:</li> <li><strong>Внутрішні роз&#39;єми:</strong>&nbsp;&nbsp;2x PCI Expless x1; 1x PCI Express x16; 1x M.2; 4x SATA II;&nbsp;</li> <li><strong>Порти:</strong>&nbsp;6x USB 2.0; 1x PS/2 keyboard; 1x PS/2 mouse; 1x RJ-45; 3x audio inout.</li> <li><strong>Живлення</strong>: 24+ 8 pin;</li> <li><strong>Розміри:</strong>&nbsp;215 х 185 мм;</li> <li><strong>Пакування</strong>: ОЕМ.</li> </ul> <p><strong>Оперативна пам&#39;ять</strong></p> <ul> <li><strong>Об&#39;єм: 32&nbsp;GB (2 x 16 GB);</strong></li> <li><strong>Стандарт: DDR3 ECC;</strong></li> <li><strong>Частота:&nbsp;1866 MHz.</strong></li> <li><strong>ЕСС (автовиправлення помилок): є.</strong></li> </ul> <p>&nbsp;</p> <p><strong>Охолодження для процесора</strong></p> <ul> <li><strong>Розмір вентилятора:&nbsp;120&times;120&times;25 мм;</strong></li> <li><strong>Тип: башта;</strong></li> <li><strong>Кількість теплових трубок: 6 шт&nbsp;діаметр 6 мм;</strong></li> <li><strong>Максимальна швидкість: 1500&plusmn;10% об/хв;</strong></li> <li><strong>Інтерфейс підключення: 3-pin;</strong></li> <li><strong>Теплопакет: 150 Вт</strong></li> </ul> <p>&nbsp;</p> <p><strong>Компект поставки:</strong></p> <p>1. Материнська плата.</p> <p>2. Процесор.</p> <p>3. Оперативна пам&#39;ять.</p> <p>4. Охолодження для процесора;</p> <p>5. Кабель SATA.</p> <p>6. Задня планка матплати для монтажу у системний блок.</p> <p>7. Рамка перехідник для кріплення кулера AMD на сокет 2011.</p> ]]>
 </description_ua>
-<stock_quantity>5</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <param name="Сокет">Socket 2011</param>
 <param name="Формфактор">MicroATX</param>
 <param name="Поддержка памяти">DDR3</param>
@@ -27671,7 +27671,7 @@ RTX 3060 Ti Dual Mini OC</strong></p>
 <param name="Гарантия">6 месяцев</param>
 <param name="Доставка/Оплата">Відправка замовлень протягом 1-3 робочих днів (переважно відправка в понеділок, середу, п'ятницю).  В зв'язку з перебоями електропостачання та інтернету можливі затримки в опрацюванні замовлень. В деяких індивідуальних випадках необхідна передплата.</param>
 </offer>
-<offer id="2042841880" available="true">
+<offer id="2042841880" available="false">
 <url>https://kozatchok.prom.ua/p2042841880-komplekt-materinskaya-plata.html</url>
 <price>9970</price>
 <currencyId>UAH</currencyId>
@@ -27695,7 +27695,7 @@ RTX 3060 Ti Dual Mini OC</strong></p>
 <description_ua>
 <![CDATA[ <p><strong>Комплект:</strong></p> <p><strong>-&nbsp; материнська плата X79G, LGA 2011 (нова);&nbsp;</strong>(код&nbsp;№3022)</p> <p><strong>- процесор&nbsp;Intel Xeon E5-2690 V2, 3,0&nbsp;GHz 10 ядер (20 потоків)&nbsp;(Б/В) ОЕМ;&nbsp;&nbsp;</strong>(код&nbsp;№3139)</p> <p><strong>- RAM&nbsp;DDR3 64 GB (2 x 32 GB) 1866GHz ECC&nbsp;(Б/В).&nbsp;</strong>(код&nbsp;№779)</p> <p>-&nbsp;<strong>Охолодження для процесора Cold State Extreme 602 90 мм 3-pin&nbsp;</strong>(код&nbsp;№225)</p> <p>&nbsp;</p> <p><u><span style="font-size:18px"><strong>Характеристики</strong></span></u></p> <p><strong>Процесор</strong></p> <ul> <li>Модель:&nbsp;<strong>Intel Xeon E5-2690 V2, 3,0&nbsp;GHz;</strong></li> <li>Кількість ядер (потоків): <strong>&nbsp;</strong>&nbsp;&nbsp;<strong>10 ядер (20 потоків);</strong></li> <li>Тактова частота: &nbsp;<strong>3,0GHz (3.6GHz TurboBoost).</strong></li> <li>Об&#39;єм кешу: <strong>L3 25 MB</strong></li> <li><strong>TDP:&nbsp;130 Watt</strong></li> </ul> <p><strong>Материнська плата</strong></p> <ul> <li><strong>Модель</strong>: X79G;</li> <li><strong>Форм-фактор:</strong>&nbsp;Micro-ATX.</li> <li><strong>Сокет:&nbsp;</strong>LGA2011.</li> <li><strong>Максимальна частота ОЗУ:</strong>&nbsp;1866GHz.</li> <li><strong>Кількість слотів пам&#39;яті:</strong>&nbsp;4, Dual Channels;</li> <li><strong>Чіпсет</strong>: Intel C600/X79.</li> <li><strong>Мережа</strong>: Realtek RTL8168/8111;</li> <li><strong>Звук:</strong>&nbsp;Realtek ATI Radeon HDMI:</li> <li><strong>Внутрішні роз&#39;єми:</strong>&nbsp;&nbsp;2x PCI Expless x1; 1x PCI Express x16 3,0; 1x M.2; 4x SATA II;&nbsp;</li> <li><strong>Порти:</strong>&nbsp;6x USB 2.0; 1x PS/2 keyboard; 1x PS/2 mouse; 1x RJ-45; 3x audio inout.</li> <li><strong>Живлення</strong>: 24+ 8 pin;</li> <li><strong>Розміри:</strong>&nbsp;215 х 185 мм;</li> <li><strong>Пакування</strong>: ОЕМ.</li> </ul> <p><strong>Оперативна пам&#39;ять</strong></p> <ul> <li><strong>Об&#39;єм: 64 GB (2 x 32 GB);</strong></li> <li><strong>Стандарт: DDR3 ECC;</strong></li> <li><strong>Частота:&nbsp;1866 MHz.</strong></li> <li><strong>ЕСС (автовиправлення помилок): є.</strong></li> </ul> <p>&nbsp;</p> <p><strong>Охолодження для процесора</strong></p> <ul> <li><strong>Розмір вентилятора:&nbsp;2 шт, 90&times;90&times;25 мм;</strong></li> <li><strong>Тип: двохсекційна башта;</strong></li> <li><strong>Кількість теплових трубок: 6 шт&nbsp;діаметр 6 мм;</strong></li> <li><strong>Максимальна швидкість: 1800 &plusmn;10% об/хв;</strong></li> <li><strong>Інтерфейс підключення: 3-pin;</strong></li> <li><strong>Теплопакет: 150 Вт</strong></li> </ul> <p>&nbsp;</p> <p><strong>Компект поставки:</strong></p> <p>1. Материнська плата.</p> <p>2. Процесор.</p> <p>3. Оперативна пам&#39;ять.</p> <p>4. Охолодження для процесора;</p> <p>5. Кабель SATA.</p> <p>6. Задня планка матплати для монтажу у системний блок.</p> <p>7. Рамка перехідник для кріплення кулера AMD на сокет 2011.</p> ]]>
 </description_ua>
-<stock_quantity>5</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <param name="Сокет">Socket 2011</param>
 <param name="Формфактор">MicroATX</param>
 <param name="Поддержка памяти">DDR3</param>
@@ -27708,7 +27708,7 @@ RTX 3060 Ti Dual Mini OC</strong></p>
 <param name="Гарантия">6 месяцев</param>
 <param name="Доставка/Оплата">Відправка замовлень протягом 1-3 робочих днів (переважно відправка в понеділок, середу, п'ятницю).  В зв'язку з перебоями електропостачання та інтернету можливі затримки в опрацюванні замовлень. В деяких індивідуальних випадках необхідна передплата.</param>
 </offer>
-<offer id="2180054328" available="true">
+<offer id="2180054328" available="false">
 <url>https://kozatchok.prom.ua/p2180054328-komplekt-materinskaya-plata.html</url>
 <price>5580</price>
 <currencyId>UAH</currencyId>
@@ -27731,7 +27731,7 @@ RTX 3060 Ti Dual Mini OC</strong></p>
 <description_ua>
 <![CDATA[ <p><strong>Комплект:</strong></p> <p><strong>-&nbsp; материнська плата X79G, LGA 2011 (нова);&nbsp;</strong>(код&nbsp;№3022)</p> <p><strong>- процесор&nbsp;Intel Xeon E5-2690 V2, 3,0&nbsp;GHz 10 ядер (20 потоків)&nbsp;(Б/В) ОЕМ;&nbsp;&nbsp;</strong>(код&nbsp;№3139)</p> <p><strong>- RAM&nbsp;DDR3 16 GB (1 x 16 GB)&nbsp;1866GHz ECC&nbsp;(Б/В).&nbsp;</strong>(код&nbsp;№776)</p> <p>-&nbsp;<strong>Охолодження для процесора BingHong Ice Storm 603 3-pin 120 мм&nbsp;</strong>(код&nbsp;№276)</p> <p>&nbsp;</p> <p><u><span style="font-size:18px"><strong>Характеристики</strong></span></u></p> <p><strong>Процесор</strong></p> <ul> <li>Модель:&nbsp;<strong>Intel Xeon E5-2690 V2, 3,0&nbsp;GHz;</strong></li> <li>Кількість ядер (потоків): <strong>&nbsp;</strong>&nbsp;&nbsp;<strong>10 ядер (20 потоків);</strong></li> <li>Тактова частота: &nbsp;<strong>3,0GHz (3.6GHz TurboBoost).</strong></li> <li>Об&#39;єм кешу: <strong>L3 25 MB</strong></li> <li><strong>TDP:&nbsp;130 Watt</strong></li> </ul> <p><strong>Материнська плата</strong></p> <ul> <li><strong>Модель</strong>: X79G;</li> <li><strong>Форм-фактор:</strong>&nbsp;Micro-ATX.</li> <li><strong>Сокет:&nbsp;</strong>LGA2011.</li> <li><strong>Максимальна частота ОЗУ:</strong>&nbsp;1866GHz.</li> <li><strong>Кількість слотів пам&#39;яті:</strong>&nbsp;4, Dual Channels;</li> <li><strong>Чіпсет</strong>: Intel C600/X79.</li> <li><strong>Мережа</strong>: Realtek RTL8168/8111;</li> <li><strong>Звук:</strong>&nbsp;Realtek ATI Radeon HDMI:</li> <li><strong>Внутрішні роз&#39;єми:</strong>&nbsp;&nbsp;2x PCI Expless x1; 1x PCI Express x16 3,0; 1x M.2; 4x SATA II;&nbsp;</li> <li><strong>Порти:</strong>&nbsp;6x USB 2.0; 1x PS/2 keyboard; 1x PS/2 mouse; 1x RJ-45; 3x audio inout.</li> <li><strong>Живлення</strong>: 24+ 8 pin;</li> <li><strong>Розміри:</strong>&nbsp;215 х 185 мм;</li> <li><strong>Пакування</strong>: ОЕМ.</li> </ul> <p><strong>Оперативна пам&#39;ять</strong></p> <ul> <li><strong>Об&#39;єм: 16 GB (1 x 16 GB);</strong></li> <li><strong>Стандарт: DDR3 ECC;</strong></li> <li><strong>Частота:&nbsp;1866 MHz.</strong></li> <li><strong>ЕСС (автовиправлення помилок): є.</strong></li> </ul> <p>&nbsp;</p> <p><strong>Охолодження для процесора</strong></p> <ul> <li><strong>Розмір вентилятора:&nbsp;120&times;120&times;25 мм;</strong></li> <li><strong>Тип: башта;</strong></li> <li><strong>Кількість теплових трубок: 6 шт&nbsp;діаметр 6 мм;</strong></li> <li><strong>Максимальна швидкість: 1500&plusmn;10% об/хв;</strong></li> <li><strong>Інтерфейс підключення: 3-pin;</strong></li> <li><strong>Теплопакет: 150 Вт</strong></li> </ul> <p>&nbsp;</p> <p><strong>Компект поставки:</strong></p> <p>1. Материнська плата.</p> <p>2. Процесор.</p> <p>3. Оперативна пам&#39;ять.</p> <p>4. Охолодження для процесора;</p> <p>5. Кабель SATA.</p> <p>6. Задня планка матплати для монтажу у системний блок.</p> <p>7. Рамка перехідник для кріплення кулера AMD на сокет 2011.</p> ]]>
 </description_ua>
-<stock_quantity>5</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <param name="Сокет">Socket 2011</param>
 <param name="Формфактор">MicroATX</param>
 <param name="Поддержка памяти">DDR3</param>
@@ -27744,7 +27744,7 @@ RTX 3060 Ti Dual Mini OC</strong></p>
 <param name="Гарантия">6 месяцев</param>
 <param name="Доставка/Оплата">Відправка замовлень протягом 1-3 робочих днів (переважно відправка в понеділок, середу, п'ятницю).  В зв'язку з перебоями електропостачання та інтернету можливі затримки в опрацюванні замовлень. В деяких індивідуальних випадках необхідна передплата.</param>
 </offer>
-<offer id="2180070588" available="true">
+<offer id="2180070588" available="false">
 <url>https://kozatchok.prom.ua/p2180070588-komplekt-materinskaya-plata.html</url>
 <price>9970</price>
 <currencyId>UAH</currencyId>
@@ -27767,7 +27767,7 @@ RTX 3060 Ti Dual Mini OC</strong></p>
 <description_ua>
 <![CDATA[ <p><strong>Комплект:</strong></p> <p><strong>-&nbsp; материнська плата X79G, LGA 2011 (нова);&nbsp;</strong>(код&nbsp;№3022)</p> <p><strong>- процесор&nbsp;Intel Xeon E5-2690 V2, 3,0&nbsp;GHz 10 ядер (20 потоків)&nbsp;(Б/В) ОЕМ;&nbsp;&nbsp;</strong>(код&nbsp;№3139)</p> <p><strong>- RAM&nbsp;DDR3 64 GB (2 x 32 GB) 1866GHz ECC&nbsp;(Б/В).&nbsp;</strong>(код&nbsp;№779)</p> <p>-&nbsp;<strong>Охолодження для процесора BingHong Ice Storm 603 3-pin 120 мм&nbsp;</strong>(код&nbsp;№276)</p> <p>&nbsp;</p> <p><u><span style="font-size:18px"><strong>Характеристики</strong></span></u></p> <p><strong>Процесор</strong></p> <ul> <li>Модель:&nbsp;<strong>Intel Xeon E5-2690 V2, 3,0&nbsp;GHz;</strong></li> <li>Кількість ядер (потоків): <strong>&nbsp;</strong>&nbsp;&nbsp;<strong>10 ядер (20 потоків);</strong></li> <li>Тактова частота: &nbsp;<strong>3,0GHz (3.6GHz TurboBoost).</strong></li> <li>Об&#39;єм кешу: <strong>L3 25 MB</strong></li> <li><strong>TDP:&nbsp;130 Watt</strong></li> </ul> <p><strong>Материнська плата</strong></p> <ul> <li><strong>Модель</strong>: X79G;</li> <li><strong>Форм-фактор:</strong>&nbsp;Micro-ATX.</li> <li><strong>Сокет:&nbsp;</strong>LGA2011.</li> <li><strong>Максимальна частота ОЗУ:</strong>&nbsp;1866GHz.</li> <li><strong>Кількість слотів пам&#39;яті:</strong>&nbsp;4, Dual Channels;</li> <li><strong>Чіпсет</strong>: Intel C600/X79.</li> <li><strong>Мережа</strong>: Realtek RTL8168/8111;</li> <li><strong>Звук:</strong>&nbsp;Realtek ATI Radeon HDMI:</li> <li><strong>Внутрішні роз&#39;єми:</strong>&nbsp;&nbsp;2x PCI Expless x1; 1x PCI Express x16 3,0; 1x M.2; 4x SATA II;&nbsp;</li> <li><strong>Порти:</strong>&nbsp;6x USB 2.0; 1x PS/2 keyboard; 1x PS/2 mouse; 1x RJ-45; 3x audio inout.</li> <li><strong>Живлення</strong>: 24+ 8 pin;</li> <li><strong>Розміри:</strong>&nbsp;215 х 185 мм;</li> <li><strong>Пакування</strong>: ОЕМ.</li> </ul> <p><strong>Оперативна пам&#39;ять</strong></p> <ul> <li><strong>Об&#39;єм: 64 GB (2 x 32 GB);</strong></li> <li><strong>Стандарт: DDR3 ECC;</strong></li> <li><strong>Частота:&nbsp;1866 MHz.</strong></li> <li><strong>ЕСС (автовиправлення помилок): є.</strong></li> </ul> <p>&nbsp;</p> <p><strong>Охолодження для процесора</strong></p> <ul> <li><strong>Розмір вентилятора:&nbsp;120&times;120&times;25 мм;</strong></li> <li><strong>Тип: башта;</strong></li> <li><strong>Кількість теплових трубок: 6 шт&nbsp;діаметр 6 мм;</strong></li> <li><strong>Максимальна швидкість: 1500&plusmn;10% об/хв;</strong></li> <li><strong>Інтерфейс підключення: 3-pin;</strong></li> <li><strong>Теплопакет: 150 Вт</strong></li> </ul> <p>&nbsp;</p> <p><strong>Компект поставки:</strong></p> <p>1. Материнська плата.</p> <p>2. Процесор.</p> <p>3. Оперативна пам&#39;ять.</p> <p>4. Охолодження для процесора;</p> <p>5. Кабель SATA.</p> <p>6. Задня планка матплати для монтажу у системний блок.</p> <p>7. Рамка перехідник для кріплення кулера AMD на сокет 2011.</p> ]]>
 </description_ua>
-<stock_quantity>5</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <param name="Сокет">Socket 2011</param>
 <param name="Формфактор">MicroATX</param>
 <param name="Поддержка памяти">DDR3</param>
@@ -38125,7 +38125,7 @@ RTX 3060 Ti Dual Mini OC</strong></p>
 <param name="Наличие кулера">Нет</param>
 <param name="Бренд">Intel</param>
 </offer>
-<offer id="1932085834" available="true">
+<offer id="1932085834" available="false">
 <url>https://kozatchok.prom.ua/p1932085834-protsessor-intel-xeon.html</url>
 <price>1080</price>
 <currencyId>UAH</currencyId>
@@ -38143,7 +38143,7 @@ RTX 3060 Ti Dual Mini OC</strong></p>
 <description_ua>
 <![CDATA[ <p><span style="font-size:16px;">Процесор <strong>Intel </strong><span style="font-size:14.0pt"><strong>Xeon E5-2690 V2</strong> 3.0 GHz 10 Core (SR1A5)</span></span></p> <p><span style="font-size:16px;"><br /> Процесори протестовані при тривалому навантаженні.<br /> Процесори в пластиковому блістері, в комплекті&nbsp;пакетик&nbsp;термопасти</span></p> <p>&nbsp;</p> <ul> <li>Модель:&nbsp;<strong>Intel Xeon E5-2690 V2,&nbsp;3,0 GHz;</strong></li> <li><b>Socket 2011 (LGA2011);</b></li> <li>Тип&nbsp;пам&#39;яті:&nbsp;<b>DDR3 800/1066/1333/1600/1866;</b></li> <li>Підтримка пам&#39;яті&nbsp;ECC:<b> так;</b></li> <li>Кількість ядер (потоків): <strong>&nbsp;</strong>&nbsp;&nbsp;<strong>10 ядер (20 потоків);</strong></li> <li>Тактова частота: <strong>3,0 GHz (3.6GHz TurboBoost);</strong></li> <li>Об&#39;єм кешу: <strong>L3 25 MB;</strong></li> <li><strong>TDP:&nbsp;130 Watt;</strong></li> <li>Intel E5-2690 V2&nbsp;- аналог по продуктивності&nbsp;i5-10500, i7-8700K,&nbsp;i7-9700,&nbsp;i9-9900T, Ryzen 7 1700</li> </ul> <br /> <span></span> ]]>
 </description_ua>
-<stock_quantity>5</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <param name="Семейство процессора">Intel Xeon E5</param>
 <param name="Поколение процессора Intel">3 поколение (Ivy Bridge)</param>
 <param name="Тип упаковки">Tray</param>
