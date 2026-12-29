@@ -22630,7 +22630,7 @@ RTX 3060 Ti Dual Mini OC</strong></p>
 <param name="Гарантия" unit="">15 дней</param>
 <param name="Доставка/Оплата">Відправка замовлень протягом 1-3 робочих днів (переважно відправка в понеділок, середу, п'ятницю).  В зв'язку з перебоями електропостачання та інтернету можливі затримки в опрацюванні замовлень. В деяких індивідуальних випадках необхідна передплата.</param>
 </offer>
-<offer id="1890723011" available="false">
+<offer id="1890723011" available="true">
 <url>https://kozatchok.prom.ua/p1890723011-videokarta-asus-radeon.html</url>
 <price>1460</price>
 <currencyId>UAH</currencyId>
@@ -22649,7 +22649,7 @@ RTX 3060 Ti Dual Mini OC</strong></p>
 <description_ua>
 <![CDATA[ <h3><span style="font-size:14px;">Слідів ремонту немає.<br /> Всі відеокарти протестовані в стрес-тесті FurMark при тривалому навантаженні.</span><br /> <br /> &nbsp;</h3> <h3><span style="font-size:14px;">Всі відеокарти з розбірки системних блоків з бізнес сфери (офісні, інтернет клуби, інтернет-кафе тощо).&nbsp;<br /> <br /> <br /> Максимальне енергоспоживання, Вт: ~ 75</span></h3> <h3>Додаткове живлення не потрібне.</h3> <h3><span style="font-size:14px;">Мінімальні вимоги до блоку живлення, Вт: 350</span></h3> <h3><span style="font-size:14px;">Тип упаковки: OEM</span></h3> <h3><span style="font-size:14px;">Комплектація: відеокарта,&nbsp;<span style="font-size:14px;">перехідник DVI-VGA</span><br /> <img alt="" /></span></h3> <h2>&nbsp;</h2> <p>&nbsp;</p> ]]>
 </description_ua>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <param name="Графический чип">HD7750</param>
 <param name="Объем памяти">1 ГБ</param>
 <param name="Разрядность шины памяти">128 бит</param>
